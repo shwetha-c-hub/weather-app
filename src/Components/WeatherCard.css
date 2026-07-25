@@ -1,0 +1,43 @@
+.WeatherCard {
+    width: 380px;
+    margin-top: 30px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.WeatherCard h2 {
+    font-size: 4rem;
+    color: #1F2937;
+}
+
+.WeatherCard h3 {
+    margin-top: 10px;
+
+    font-size: 2rem;
+
+    color: #374151;
+}
+
+.WeatherCard p {
+    margin-top: 12px;
+
+    color: #6B7280;
+
+    font-size: 1.1rem;
+}
+
+.WeatherInfo {
+    margin-top: 30px;
+
+    display: flex;
+
+    justify-content: space-between;
+}

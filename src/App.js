@@ -1,24 +1,26 @@
-import logo from './logo.svg';
-import './App.css';
+import "./App.css";
+import SearchBar from "./Components/SearchBar";
+import WeatherCard from "./Components/WeatherCard";
+import { useState } from "react";
 
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+  const [searchedCity, setSearchedCity] = useState("");
+
+  return (<>
+    <div className="app">
+      <h1>Weather App</h1>
+      <SearchBar onSearch={setSearchedCity} />
+
+      <WeatherCard
+        city="Bengaluru"
+        temperature={28}
+        condition="☀️ Clear Sky"
+        humidity={56}
+        windSpeed={7}
+      />
+    </div><p>Searched City: {searchedCity}</p>
+
+  </>
   );
 }
 
