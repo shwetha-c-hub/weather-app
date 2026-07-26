@@ -4,6 +4,8 @@ import "./SearchBar.css";
 function SearchBar({ onSearch }) {
     const [city, setCity] = useState("");
     function HandleSearch() {
+        console.log("Button Clicked");
+        console.log(city);
         onSearch(city);
     }
     return (
