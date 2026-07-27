@@ -1,4 +1,6 @@
 import "./WeatherCard.css";
+
+
 function GetWeatherIcon(condition) {
     const weather = condition.toLowerCase();
 
@@ -20,13 +22,14 @@ function WeatherCard({
     humidity,
     windSpeed,
 }) {
+    const icon = GetWeatherIcon(condition);
     return (
         <div className="WeatherCard">
             <h2>{temperature}°C</h2>
 
             <h3>{city}</h3>
 
-            <p>{condition}</p>
+            <p>{icon}{condition}</p>
 
             <div className="WeatherInfo">
                 <p>💧 Humidity: {humidity}%</p>
