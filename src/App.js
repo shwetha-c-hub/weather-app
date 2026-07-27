@@ -2,6 +2,7 @@ import "./App.css";
 import SearchBar from "./Components/SearchBar";
 import WeatherCard from "./Components/WeatherCard";
 import { useState } from "react";
+import Loader from "./Components/Loader";
 
 function App() {
   const [searchedCity, setSearchedCity] = useState("");
@@ -54,7 +55,7 @@ function App() {
     <div className={`app ${backgroundClass}`}>
       <h1>Weather App</h1>
       <SearchBar onSearch={FetchWeather} />
-      {loading && <p>Loading...</p>}
+      {loading && <Loader />}
       {error && <p className="Error">{error}</p>}
       {weather && (
         <WeatherCard

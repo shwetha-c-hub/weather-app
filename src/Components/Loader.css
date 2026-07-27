@@ -1,0 +1,30 @@
+.Loader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.Spinner {
+    width: 45px;
+    height: 45px;
+    border: 5px solid #d6ccc2;
+    border-top: 5px solid #3841e9;
+    border-radius: 50%;
+    animation: Spin 1s linear infinite;
+}
+
+@keyframes Spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.Loader p {
+    margin-top: 12px;
+    font-weight: 600;
+}

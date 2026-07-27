@@ -41,3 +41,35 @@
 
     justify-content: space-between;
 }
+
+.WeatherCard {
+    animation: FadeIn 0.5s ease-in-out;
+}
+
+@keyframes FadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .WeatherCard {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .WeatherCard h2 {
+        font-size: 1.6rem;
+    }
+
+    .WeatherCard p {
+        font-size: 1rem;
+    }
+}

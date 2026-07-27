@@ -1,6 +1,6 @@
 import { useState } from "react";
 import "./SearchBar.css";
-
+import { FaSearch } from "react-icons/fa";
 function SearchBar({ onSearch }) {
     const [city, setCity] = useState("");
     function HandleSearch() {
@@ -23,10 +23,10 @@ function SearchBar({ onSearch }) {
                     }}
                 />
 
-                <button onClick={HandleSearch}>Search</button>
+                <button onClick={HandleSearch}><FaSearch /> Search</button>
             </div>
 
-            <p>{city}</p>
+
         </>
     );
 

@@ -37,3 +37,42 @@
 .SearchBar button:hover {
     background: #2563EB;
 }
+
+.SearchBar button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 10px 18px;
+    border: none;
+    border-radius: 10px;
+
+    background-color: #2e3bf3;
+    color: white;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.SearchBar button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+
+    .SearchBar {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .SearchBar input {
+        width: 100%;
+    }
+
+    .SearchBar button {
+        width: 100%;
+    }
+}

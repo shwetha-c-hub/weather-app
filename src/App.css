@@ -52,3 +52,27 @@ h1 {
 .Snowy {
   background: #F1F8FF;
 }
+
+@media (max-width: 768px) {
+
+  .app {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+h1 {
+  text-align: center;
+}
