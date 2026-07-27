@@ -16,6 +16,11 @@ function SearchBar({ onSearch }) {
                     placeholder="Enter city..."
                     value={city}
                     onChange={(event) => setCity(event.target.value)}
+                    onKeyDown={(event) => {
+                        if (event.key === "Enter") {
+                            HandleSearch();
+                        }
+                    }}
                 />
 
                 <button onClick={HandleSearch}>Search</button>

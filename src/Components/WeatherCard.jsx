@@ -1,5 +1,18 @@
 import "./WeatherCard.css";
+function GetWeatherIcon(condition) {
+    const weather = condition.toLowerCase();
 
+    if (weather.includes("clear")) return "☀️";
+    if (weather.includes("cloud")) return "☁️";
+    if (weather.includes("rain")) return "🌧️";
+    if (weather.includes("drizzle")) return "🌦️";
+    if (weather.includes("thunderstorm")) return "⛈️";
+    if (weather.includes("snow")) return "❄️";
+    if (weather.includes("mist")) return "🌫️";
+    if (weather.includes("fog")) return "🌫️";
+
+    return "🌍";
+}
 function WeatherCard({
     city,
     temperature,

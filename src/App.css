@@ -25,3 +25,30 @@ h1 {
   color: #1F2937;
   font-size: 3rem;
 }
+
+.Error {
+  color: #d62828;
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+.Default {
+  background: #F8F9FA;
+}
+
+.Sunny {
+  background: #FFF3CD;
+}
+
+.Cloudy {
+  background: #E9ECEF;
+}
+
+.Rainy {
+  background: #D6EAF8;
+}
+
+.Snowy {
+  background: #F1F8FF;
+}
